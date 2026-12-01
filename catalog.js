@@ -100,5 +100,8 @@ const workflowStages = [
     tools: [["kinematics", "Suspension Kinematics"], ["statics", "Suspension Statics"], ["vehicle-model", "Vehicle 14DOF Lab"]],
   },
   {title: "Optimization", icon: "optimize", tools: [["multibody", "Multibody Dynamics Model"]]},
-  {title: "Validate and Testing", icon: "validate", tools: [], status: "In Development"},
+  {
+    title: "Validate and Testing", icon: "validate", status: "In Development",
+    tools: [["driving-simulator", "Driving Simulator"]],
+  },
 ];

@@ -335,6 +335,24 @@ function drawToolPreview(canvas, kind) {
         [(t) => 168 - 43 * Math.abs(Math.sin(t * 9.5 + .55)), soft],
       ]);
       break;
+    case "driving-simulator": {
+      const centerX = 330;
+      const centerY = 120;
+      dot(ctx, centerX, centerY, 76, pale);
+      dot(ctx, centerX, centerY, 62, "#edf5f5");
+      for (const radius of [76, 62]) {
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, radius, 0, 2 * Math.PI);
+        ctx.strokeStyle = teal;
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+      }
+      line([[270, 103], [311, 109], [349, 109], [390, 103], [391, 119],
+        [350, 130], [337, 182], [323, 182], [310, 130], [269, 119]], teal, 2.5, true, pale);
+      dot(ctx, centerX, centerY, 9, soft);
+      line([[centerX, 45], [centerX, 57]], blue, 3);
+      break;
+    }
     case "tires":
       chart("Slip angle", "Lateral force", [
         [(t) => 160 - 102 * (1 - Math.exp(-9 * t)) + 26 * t ** 2, teal],

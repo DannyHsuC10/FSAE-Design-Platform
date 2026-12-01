@@ -72,6 +72,12 @@ const toolCatalog = [
     description: "A development project for multibody simulation and inverse dynamics optimization.",
     keywords: ["Multibody dynamics", "Inverse dynamics", "Optimization"],
   },
+  {
+    id: "driving-simulator", title: "Driving Simulator", category: "Track & Simulation", status: "Planned",
+    repository: "Driving-simulator", url: null, preview: "driving-simulator",
+    description: "A planned simple simulator for practicing basic vehicle control.",
+    keywords: ["Driving simulation", "Steering", "Vehicle control"],
+  },
 ];
 
 const workflowStages = [

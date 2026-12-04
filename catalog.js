@@ -73,9 +73,9 @@ const toolCatalog = [
     keywords: ["Multibody dynamics", "Inverse dynamics", "Optimization"],
   },
   {
-    id: "driving-simulator", title: "Driving Simulator", category: "Track & Simulation", status: "Planned",
-    repository: "Driving-simulator", url: null, preview: "driving-simulator",
-    description: "A planned simple simulator for practicing basic vehicle control.",
+    id: "driving-simulator", title: "Driving Simulator", category: "Track & Simulation", status: "In Development",
+    repository: "Driving-simulator", preview: "driving-simulator",
+    description: "A simple simulator for practicing basic vehicle control.",
     keywords: ["Driving simulation", "Steering", "Vehicle control"],
   },
 ];
@@ -101,7 +101,7 @@ const workflowStages = [
   },
   {title: "Optimization", icon: "optimize", tools: [["multibody", "Multibody Dynamics Model"]]},
   {
-    title: "Validate and Testing", icon: "validate", status: "In Development",
+    title: "Validate and Testing", icon: "validate",
     tools: [["driving-simulator", "Driving Simulator"]],
   },
 ];
